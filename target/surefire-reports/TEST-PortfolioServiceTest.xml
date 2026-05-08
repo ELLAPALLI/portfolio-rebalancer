@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="PortfolioServiceTest" time="0.072" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/opt/homebrew/Cellar/maven/3.9.15/libexec/boot/plexus-classworlds-2.9.0.jar"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Europe/Dublin"/>
+    <property name="maven.conf" value="/opt/homebrew/Cellar/maven/3.9.15/libexec/conf"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IE"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="guice_custom_class_loading" value="CHILD"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="maven.home" value="/opt/homebrew/Cellar/maven/3.9.15/libexec"/>
+    <property name="surefire.test.class.path" value="/Users/samudi/Desktop/Project/State_street Assessment/target/test-classes:/Users/samudi/Desktop/Project/State_street Assessment/target/classes:/Users/samudi/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/samudi/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/samudi/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/samudi/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/samudi/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/samudi/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/samudi/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/samudi/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/samudi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/samudi/Desktop/Project/State_street Assessment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="Launcher"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.2"/>
+    <property name="user.name" value="samudi"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.4.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/samudi/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/v1/w9bq47xj3nl_wjjvjw_rbtl40000gn/T/"/>
+    <property name="java.version" value="25.0.2"/>
+    <property name="user.dir" value="/Users/samudi/Desktop/Project/State_street Assessment"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="maven.multiModuleProjectDirectory" value="/Users/samudi/Desktop/Project/State_street Assessment"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/samudi/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25.0.2"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="classworlds.conf" value="/opt/homebrew/Cellar/maven/3.9.15/libexec/bin/m2.conf"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="library.jansi.path" value="/opt/homebrew/Cellar/maven/3.9.15/libexec/lib/jansi-native"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testHDNoAction" classname="PortfolioServiceTest" time="0.02">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_005_Verify_HD_No_Action
+Expected Shares = 0
+Actual Shares = 0.0
+TC_005_Verify_HD_No_Action PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: HD
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Current Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Target Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Difference = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculated Shares = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+]]></system-err>
+  </testcase>
+  <testcase name="testORCLShouldSellShares" classname="PortfolioServiceTest" time="0.002">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_003_Verify_ORCL_Sell_Shares
+Expected Shares = -45.45
+Actual Shares = -45.45454545454545
+TC_003_Verify_ORCL_Sell_Shares PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: ORCL
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Current Value = 30000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Target Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Difference = -10000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculated Shares = -45.45454545454545
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+]]></system-err>
+  </testcase>
+  <testcase name="testIBMShouldBuyShares" classname="PortfolioServiceTest" time="0.002">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_001_Verify_IBM_Buy_Shares
+Expected Shares = 66.67
+Actual Shares = 66.66666666666667
+TC_001_Verify_IBM_Buy_Shares PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: IBM
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Current Value = 10000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Target Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Difference = 10000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculated Shares = 66.66666666666667
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+]]></system-err>
+  </testcase>
+  <testcase name="testMSFTNoAction" classname="PortfolioServiceTest" time="0.021">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_002_Verify_MSFT_No_Action
+Expected Shares = 0
+Actual Shares = 0.0
+TC_002_Verify_MSFT_No_Action PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: MSFT
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Current Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Target Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Difference = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculated Shares = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidPrice" classname="PortfolioServiceTest" time="0.005">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_006_Verify_Invalid_Unit_Price
+Expected Exception = Unit price must be greater than zero
+Actual Exception = Unit price must be greater than zero
+TC_006_Verify_Invalid_Unit_Price PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: IBM
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+SEVERE: Invalid Unit Price
+]]></system-err>
+  </testcase>
+  <testcase name="testAAPLNoAction" classname="PortfolioServiceTest" time="0.003">
+    <system-out><![CDATA[========== START TEST CASE ==========
+Executing TC_004_Verify_AAPL_No_Action
+Expected Shares = 0
+Actual Shares = 0.0
+TC_004_Verify_AAPL_No_Action PASSED
+========== END TEST CASE ==========
+]]></system-out>
+    <system-err><![CDATA[May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculating shares for: AAPL
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Current Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Target Value = 20000.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Difference = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: Calculated Shares = 0.0
+May 08, 2026 9:23:39 A.M. service.PortfolioService calculateShares
+INFO: ------------------------------------------------
+]]></system-err>
+  </testcase>
+</testsuite>
